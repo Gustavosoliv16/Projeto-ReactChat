@@ -1,4 +1,6 @@
 Projeto rapido de um Chat, com objetivo de me familiarizar com REACT e bancos de dados
+
+
 Inspiração para o projeto: Canal Fireship
 
 
